@@ -1,11 +1,22 @@
-<div align="center">
+# Control de Estibadores
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Sistema web independiente para el control de trabajos, asistencia por horario, cuentas de tiendas y clientes externos, consumos personales, adelantos y liquidación semanal.
 
-  <h1>Built with AI Studio</h2>
+## Subir a Vercel
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+El proyecto está configurado para desplegarse directamente como aplicación estática de Vite en Vercel (`vercel.json` incluido, sin variables de entorno obligatorias).
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+### Opción 1: Desde GitHub + Vercel
+1. Sube este repositorio a GitHub.
+2. Ingresa a [vercel.com](https://vercel.com) y selecciona **Add New Project**.
+3. Importa el repositorio; Vercel detectará automáticamente **Vite**, el comando `npm run build` y la carpeta `dist`.
+4. Haz clic en **Deploy**.
 
-</div>
+### Opción 2: Con Vercel CLI
+```bash
+npm install -g vercel
+vercel --prod
+```
+
+## Nota sobre almacenamiento
+Los datos se guardan en el navegador (`localStorage`). Usa los botones **Exportar respaldo** e **Importar respaldo** en el panel principal si necesitas trasladar la información entre dispositivos o navegadores.

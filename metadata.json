@@ -1,0 +1,6 @@
+{
+  "name": "Control de Estibadores",
+  "description": "Sistema independiente para el control de trabajos, asistencia, cuentas por tienda, consumos, adelantos y liquidación semanal de estibadores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
